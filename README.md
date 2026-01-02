@@ -28,11 +28,11 @@ The dataset consists of time-series retail data enriched with external economic 
 ## Project Structure
 
 
-final_project_eda.html # Exploratory Data Analysis
-final_project_ml.html # Feature engineering and ML models
-ITM 885 Final.pptx # Final business presentation
-ITM885_project_proposal.docx # Project proposal
-README.md # Project documentation
+- final_project_eda.html # Exploratory Data Analysis
+- final_project_ml.html # Feature engineering and ML models
+- ITM 885 Final.pptx # Final business presentation
+- ITM885_project_proposal.docx # Project proposal
+- README.md # Project documentation
 
 
 
